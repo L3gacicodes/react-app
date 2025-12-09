@@ -1,0 +1,35 @@
+:root {
+  --bg: #0f172a;
+  --panel: #111827;
+  --text: #e5e7eb;
+  --muted: #9ca3af;
+  --accent: #22c55e;
+}
+
+html, body, #__next {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji";
+}
+
+a {
+  color: var(--text);
+  text-decoration: none;
+}
+
+input, textarea, button {
+  background: var(--panel);
+  border: 1px solid #1f2937;
+  color: var(--text);
+  padding: 0.75rem 1rem;
+  border-radius: 0.5rem;
+}
+
+button {
+  cursor: pointer;
+}
